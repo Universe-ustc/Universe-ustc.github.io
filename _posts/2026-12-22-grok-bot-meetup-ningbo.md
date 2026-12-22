@@ -12,7 +12,7 @@ tags:
 toc: false
 ---
 
-I went to [Grok Bot Meetup Ningbo](https://luma.com/SpaceXAI-Ningbo-20261220) on Sunday. It was at the esports hall in Yongjiang Software Park.
+I went to [Grok Bot Meetup Ningbo](https://luma.com/SpaceXAI-Ningbo-20261220) on Sunday. It was at the esports hall in Yongjiang Software Park. [铁柱](https://x.com/cgnot996) and [韭二](https://x.com/li9292), two people from the X community, organized it.
 
 That night I posted a few photos on [X](https://x.com/YL518476/status/2134660295654326603). The line I used was "We are all in the midst of this transformation in productivity." I meant that AI is no longer just a tool. It is already productivity. In that hall it was doing the work itself: trade, ads, content, running things alone. We were in the middle of that change.
 
