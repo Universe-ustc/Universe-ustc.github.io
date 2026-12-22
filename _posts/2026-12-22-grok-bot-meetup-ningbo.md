@@ -34,4 +34,4 @@ The talks were about how people are using Grok Bot. Trade, ads, content, one-per
 
 ![Agent 下乡 slide from the lightning talks](/assets/img/posts/grokbot-ningbo-2026-agent-xiaxiang.jpg)
 
-There wasn't really a break. The talks just kept going. I left wishing I had talked to more people.
+There wasn't really a break. The talks just kept going. I left wishing I had talked to more people. I hope there will be more AI events like this. They bring people together, and they help the open-source community keep going.
