@@ -46,7 +46,6 @@ social:
     - https://orcid.org/0009-0008-7780-3449
     - https://scholar.google.com/citations?user=MFgrZKwAAAAJ&hl=en
     - https://www.semanticscholar.org/author/2295277669
-    - https://openalex.org/A5133614168
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
@@ -105,7 +104,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/img/avatar.png
+avatar: /assets/img/avatar.png?v=20261222b
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.

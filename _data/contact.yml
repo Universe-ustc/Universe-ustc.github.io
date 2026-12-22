@@ -22,10 +22,6 @@
   icon: "fas fa-book"
   url: "https://www.semanticscholar.org/author/2295277669"
 
-- type: openalex
-  icon: "fas fa-project-diagram"
-  url: "https://openalex.org/A5133614168"
-
 - type: rss
   icon: "fas fa-rss"
   noblank: true

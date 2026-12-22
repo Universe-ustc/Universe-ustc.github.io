@@ -3,7 +3,7 @@ icon: fas fa-user
 order: 1
 ---
 
-<img src="/assets/img/avatar.png" alt="Yijuan Liang" class="about-photo" width="180" height="180">
+<img src="/assets/img/avatar.png?v=20261222b" alt="Yijuan Liang" class="about-photo" width="180" height="180">
 
 ## About Me
 
@@ -64,5 +64,4 @@ Before entering my PhD program, I spent three years in USTC's graduate program i
 - **ORCID:** [0009-0008-7780-3449](https://orcid.org/0009-0008-7780-3449)
 - **Google Scholar:** [Profile](https://scholar.google.com/citations?user=MFgrZKwAAAAJ&hl=en)
 - **Semantic Scholar:** [Yijuan Liang](https://www.semanticscholar.org/author/2295277669)
-- **OpenAlex:** [A5133614168](https://openalex.org/A5133614168)
 - **rednote:** [EITNLP Group](https://www.xiaohongshu.com/search_result?keyword=49763045103) (ID 49763045103)
