@@ -32,4 +32,6 @@ The talks were about how people are using Grok Bot. Trade, ads, content, one-per
 
 ![A slide from one of the talks](/assets/img/posts/grokbot-ningbo-2026-content-ops.jpg)
 
+![Agent 下乡 slide from the lightning talks](/assets/img/posts/grokbot-ningbo-2026-agent-xiaxiang.jpg)
+
 There wasn't really a break. The talks just kept going. I left wishing I had talked to more people.
