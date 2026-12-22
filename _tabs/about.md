@@ -60,6 +60,7 @@ Before entering my PhD program, I spent three years in USTC's graduate program i
 
 - **Email:** [yjliang@mail.ustc.edu.cn](mailto:yjliang@mail.ustc.edu.cn) · [yijuanliang0625@gmail.com](mailto:yijuanliang0625@gmail.com)
 - **GitHub:** [Universe-ustc](https://github.com/Universe-ustc)
+- **X:** [@YL518476](https://x.com/YL518476)
 - **ORCID:** [0009-0008-7780-3449](https://orcid.org/0009-0008-7780-3449)
 - **Google Scholar:** [Profile](https://scholar.google.com/citations?user=MFgrZKwAAAAJ&hl=en)
 - **Semantic Scholar:** [Yijuan Liang](https://www.semanticscholar.org/author/2295277669)
