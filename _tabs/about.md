@@ -3,7 +3,7 @@ icon: fas fa-user
 order: 1
 ---
 
-<img src="/assets/img/avatar.png?v=20261222c" alt="Yijuan Liang" class="about-photo" width="180" height="180">
+<img src="/assets/img/avatar.png?v=20261222d" alt="Yijuan Liang" class="about-photo" width="180" height="180">
 
 ## About Me
 
